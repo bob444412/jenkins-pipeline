@@ -4,13 +4,14 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building from SCM...'
+                echo 'Building...'
+                sleep 1000
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Testing from SCM...'
+                echo 'Testing...'
             }
         }
     }
